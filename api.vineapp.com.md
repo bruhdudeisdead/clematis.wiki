@@ -116,6 +116,118 @@ Response data:
     "success": true
 }
 ```
+# Timelines
+## Get Home Timeline
+`GET /timelines/graph`
+
+Request data:
+
+* `page` (query parameter)
+
+Response data:
+
+```
+{
+    "code": "",
+    "data": {
+        "count": 1,
+        "records": [
+            {
+                "liked": 1,
+                "foursquareVenueId": null,
+                "userId": 1,
+                "private": 0,
+                "likes": {
+                    "count": 1,
+                    "records": [
+                        {
+                            "username": "bruhdude",
+                            "verified": 1,
+                            "avatarUrl": "https://media-ivy.a1429.lol/avatars/1763520077404_1_1.3.3.jpg",
+                            "created": "2025-11-19T02:50:43.000",
+                            "userId": 1,
+                            "location": "clematis",
+                            "likeId": 1,
+                            "user": {
+                                "username": "bruhdude",
+                                "verified": 1,
+                                "description": "It works!",
+                                "avatarUrl": "https://media-ivy.a1429.lol/avatars/1763520077404_1_1.3.3.jpg",
+                                "userId": 1,
+                                "location": "clematis",
+                                "explicitContent": null
+                            }
+                        }
+                    ]
+                },
+                "loops": {
+                    "count": 0,
+                    "created": "2025-11-19T02:39:13.000",
+                    "velocity": 0.1,
+                    "onFire": 0
+                },
+                "thumbnailUrl": "https://media-ivy.a1429.lol/thumbnails/1763519953340_thumbnail.jpg",
+                "explicitContent": 0,
+                "myRepostId": null,
+                "vanityUrls": [],
+                "verified": 1,
+                "avatarUrl": "https://media-ivy.a1429.lol/avatars/1763520077404_1_1.3.3.jpg",
+                "videoUrls": [
+                    {
+                        "format": "h264",
+                        "rate": 30,
+                        "videoUrl": "https://media-ivy.a1429.lol/videos/1763519931488_1_1.3.3.mp4"
+                    },
+                    {
+                        "format": "webm",
+                        "rate": 30,
+                        "videoUrl": "https://media-ivy.a1429.lol/videos/1763519931488_1_1.3.3.mp4"
+                    }
+                ],
+                "comments": {
+                    "count": 0,
+                    "records": []
+                },
+                "entities": [],
+                "videoLowURL": "https://media-ivy.a1429.lol/videos/1763519931488_1_1.3.3.mp4",
+                "videoPreview": "https://media-ivy.a1429.lol/videos/1763519931488_1_1.3.3.mp4",
+                "permalinkUrl": "https://example.com/v/7396738795913089024",
+                "username": "bruhdude",
+                "description": "Keyboard",
+                "postId": 7396738795913089000,
+                "videoUrl": "https://media-ivy.a1429.lol/videos/1763519931488_1_1.3.3.mp4",
+                "created": "2025-11-19T02:39:13.000",
+                "shareUrl": "https://example.com/v/7396738795913089024",
+                "following": 0,
+                "user": {
+                    "userId": 1,
+                    "avatarUrl": "https://media-ivy.a1429.lol/avatars/1763520077404_1_1.3.3.jpg",
+                    "description": "It works!",
+                    "location": "clematis",
+                    "username": "bruhdude",
+                    "verified": 1,
+                    "profileBackground": "0x5082e5",
+                    "following": 0,
+                    "explicitContent": null
+                },
+                "tags": [],
+                "promoted": 0,
+                "reposts": {
+                    "count": 0,
+                    "records": []
+                }
+            }
+        ],
+        "previousPage": 1,
+        "backAnchor": -1,
+        "anchor": 0,
+        "nextPage": 2
+    },
+    "size": 15,
+    "success": true,
+    "error": ""
+}
+```
 # Users
 ## Update Profile
 `PUT /users/(user id)`
