@@ -1,11 +1,12 @@
 You will need to find the package for your desired version, this guide will not get into that but it is somewhat easy.
 # iOS
-For iOS devices, you can either hex edit the app yourself, or use the tweak "VineRedirect" from [cydia.bag-xml.com](https://cydia.bag-xml.com/). This guide will cover the latter first.  
+For iOS devices, you can either hex patch the app yourself, or use the tweak "VineRedirect" from [cydia.bag-xml.com](https://cydia.bag-xml.com/). This guide will cover the latter first.  
+## VineRedirect
 After installing VineRedirect, open Settings, scroll down to VineRedirect, and put in your API's URL.  
 Be sure to **NOT** put a slash at the end.  
 Then, open the app (or restart it if it's already open). You should be able to sign in or sign up now.
-
-To hex edit the app, use either [HxD for Windows](https://mh-nexus.de/en/hxd/), [Hex Fiend for Mac](https://hexfiend.com/), or [HexEd.it in a browser](https://hexed.it/).  
+## Hex Patch
+To hex patch the app, use either [HxD for Windows](https://mh-nexus.de/en/hxd/), [Hex Fiend for Mac](https://hexfiend.com/), or [HexEd.it in a browser](https://hexed.it/).  
 Download the version of the app you want to patch, change the file extension from ".ipa" to ".zip". Extract it.  
 The result may differ depending on the version. You may get a "Payload" folder, or you may get a folder with the name of the original file.  
 Whatever the case, there will still be a Payload folder. Go into it, and go into "iphone.app" (or "Vine.app" if patching a later version).  
