@@ -232,6 +232,7 @@ Response data:
 ## Get Notifications
 `GET /users/(user id)/notifications`
 No matter the user ID, this endpoint should only show the notifications of the authenticated user.  
+If there are unread notifications, and the `clear` query parameter is set to `1` (or if the user's app version is 1.x.x), all of them should be marked as read.  
 Type IDs:  
 * 1 - follow
 * 2 - like
