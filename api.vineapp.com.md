@@ -229,6 +229,45 @@ Response data:
 }
 ```
 # Users
+## Get Notifications
+`GET /users/(user id)/notifications`
+No matter the user ID, this endpoint should only show the notifications of the authenticated user.  
+Type IDs:  
+* 1 - follow
+* 2 - like
+* 3 - comment
+* 4 - repost
+* 5 - follow (again?)
+* 6 - moderation action
+* 7 - mention
+* 8 - mention in comments
+
+Response data:  
+
+```
+{
+    "code": "",
+    "data": {
+        "count": 1,
+        "records": [
+            {
+                "body": "<: user | vine://user-id/123 :>johndoe<:> liked your post",
+                "userId": 123,
+                "thumbnailUrl": "https://example.com/thumbnail.jpg",
+                "avatarUrl": "https://example.com/avatar.jpg,
+                "username": "johndoe",
+                "notificationTypeId": 2,
+                "created": "2026-01-01T19:00:00.000000",
+                "postId": 133899143138517000,
+            }
+        ],
+        "previousPage": null,
+        "anchor": 0,
+        "nextPage": null,
+        "size": 20
+    }
+}
+```
 ## Update Profile
 `PUT /users/(user id)`
 
