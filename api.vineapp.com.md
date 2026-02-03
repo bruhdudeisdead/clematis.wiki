@@ -116,6 +116,30 @@ Response data:
     "success": true
 }
 ```
+# Tags
+## Search Tags
+`GET /tags/search/(query)`
+
+Response data:
+
+```
+{
+    "code": "",
+    "data": {
+        "count": 1,
+        "records": [
+            {
+                "tagId": 1,
+                "tag": "tag",
+            }
+        ]
+        "previousPage": 1,
+        "backAnchor": -1,
+        "anchor": 0,
+        "nextPage": 2
+    }
+}
+```
 # Timelines
 ## Get Home Timeline
 `GET /timelines/graph`
